@@ -8,7 +8,7 @@ When the display has the proper pin order, the pins line up like this:
 ![SSD1306 VCC-GND-SCL-SDA OLED side view](https://user-images.githubusercontent.com/3480859/184507418-f6d14463-e922-42a2-bf9e-162d4d307d62.jpg)
 
 This tracker has a display with the preferred pin order VCC-GND-SCL-SDA soldered-on:
-![photo_2022-06-21_14-33-54](https://user-images.githubusercontent.com/3480859/184507968-87b4b497-c918-437b-89cb-aa816ab71657.jpg)
+![image](https://user-images.githubusercontent.com/3480859/184508016-6c63da36-f725-410e-8bbe-76cddda7c777.png)
 
 # SSD1306 OLED with GND-VCC-SCL-SDA pin order
 This SSD1306 display has the wrong pin order for the TTGO T-Beam boards:
