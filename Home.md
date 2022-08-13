@@ -1,15 +1,20 @@
-# LoRa-APRS Tracker #
+# About 
+What makes LoRa-APRS better than the APRS of the 1980's?  The functions of a LoRa-APRS tracker.  See
 
-* About
+# Hardware
+What board is compatible with the LoRa_APRS_Tracker firmware?  See [Hardware](https://github.com/lora-aprs/LoRa_APRS_Tracker/wiki/Hardware)
 
-* Hardware
+# Displays
+Your board did not come with a display?  See [Displays](https://github.com/lora-aprs/LoRa_APRS_Tracker/wiki/Displays)
 
-* Displays
+# Antennas
+You will need a good antenna for your tracker.  This section is all about antennas and their expected performance.  See
 
-* Getting Started
+# Getting started
+Once you have a board with a display and a good antenna, what do I need to flash my board?  See
 
-* Antennas
+# Amplifiers
+This section is all about amplifiers that have been used in conjuction with LoRa-APRS trackers.  See
 
-* Amplifiers
-
-
+# References
+Need a couple of videos as an introduction?  Here are the best ones.  See
