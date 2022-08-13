@@ -1,5 +1,5 @@
 # About 
-What makes LoRa-APRS better than the APRS of the 1980's?  The functions of a LoRa-APRS tracker.  See
+What makes LoRa-APRS better than the APRS of the 1980's?  The functions of a LoRa-APRS tracker.  See [About](https://github.com/lora-aprs/LoRa_APRS_Tracker/wiki/About)
 
 # Hardware
 What board is compatible with the LoRa_APRS_Tracker firmware?  See [Hardware](https://github.com/lora-aprs/LoRa_APRS_Tracker/wiki/Hardware)
