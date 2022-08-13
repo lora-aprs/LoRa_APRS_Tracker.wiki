@@ -4,6 +4,8 @@
 
 * Hardware
 
+* Displays
+
 * Getting Started
 
 * Antennas
