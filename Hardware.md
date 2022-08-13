@@ -1,4 +1,3 @@
-# Hardware
 Currently there are three boards that will work with the LoRa_APRS_Tracker firmware
 * TTGO T-Beam 433MHz ESP32 LoRa V0.7
 * TTGO T-Beam 433MHz ESP32 LoRa V1.0
