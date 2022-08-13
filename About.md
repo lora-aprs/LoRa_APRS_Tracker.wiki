@@ -12,7 +12,7 @@ Benefits of LoRa, processing gain
 
 # Where are LoRa APRS iGates located near me?
 Here's a map
-[LoRa APRS iGate all over the world](http://lora-aprsdirect.sarimesh.net/)
+[LoRa APRS iGates all over the world](http://lora-aprsdirect.sarimesh.net/)
 
 #Where is the data displayed?
 [APRS.FI](https://aprs.fi)
