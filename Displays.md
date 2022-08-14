@@ -15,7 +15,9 @@ Photo courtesy Konrad Roeder, WA4OSH
 
 # SSD1306 OLED with GND-VCC-SCL-SDA pin order
 This SSD1306 display has the wrong pin order for the TTGO T-Beam boards:
+
 ![photo_2022-06-21_14-33-54-crop](https://user-images.githubusercontent.com/3480859/184519436-2ec1e01e-b943-4d9a-9084-b2825183427e.jpg)
+
 Photo courtesy Konrad Roeder, WA4OSH
 
 In order to use this OLED display, solder the OLED board onto the main board this way:
