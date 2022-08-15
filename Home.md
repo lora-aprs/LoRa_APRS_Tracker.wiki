@@ -20,4 +20,4 @@ This section is all about amplifiers that have been used in conjuction with LoRa
 Need a couple of videos as an introduction?  Here are the best ones.  See
 
 # Contributors
-There are many people that contributed to this project in many different forms. Our Telegram group is quite active.  If your are still not part of it we would like to invite you to join it on LoRa-APRS
+There are many people that contributed to this project in many different forms. Our Telegram group is quite active.  If have Telegram on your phone or PC, we would like to invite you to join our chat group on [LoRa-APRS on Telegram](https://t.me/Lora_APRS)
