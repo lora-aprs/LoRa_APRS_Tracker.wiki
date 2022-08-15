@@ -8,7 +8,7 @@ What board is compatible with the LoRa_APRS_Tracker firmware?  See [Hardware](ht
 Your board did not come with a display?  See [Displays](https://github.com/lora-aprs/LoRa_APRS_Tracker/wiki/Displays)
 
 # Antennas
-You will need a good antenna for your tracker.  This section is all about antennas and their expected performance.  See
+You will need a good antenna for your tracker.  This section is all about antennas and their expected performance.  See [Antennas](https://github.com/lora-aprs/LoRa_APRS_Tracker/wiki/Antennas)
 
 # Getting started
 Once you have a board with a display and a good antenna, what do I need to flash my board?  See
