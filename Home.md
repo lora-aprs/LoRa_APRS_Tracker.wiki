@@ -17,7 +17,7 @@ Once you have a board with a display and a good antenna, what do I need to flash
 This section is all about amplifiers that have been used in conjuction with LoRa-APRS trackers.  See
 
 # References
-Need a couple of videos as an introduction?  Here are the best ones.  See
+Need a couple of articles or videos as an introduction?  Here are the best ones.  See [References](https://github.com/lora-aprs/LoRa_APRS_Tracker/wiki/References)
 
 # Contributors
 There are many people that contributed to this project in many different forms. Our Telegram group is quite active.  If have Telegram on your phone or PC, we would like to invite you to join our chat group on [LoRa-APRS on Telegram](https://t.me/Lora_APRS)
