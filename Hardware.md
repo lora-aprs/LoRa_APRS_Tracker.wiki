@@ -1,4 +1,7 @@
 This is the most recent TTGO T-Beam **433MHz** ESP LoRa V1.1 board
+![TTGO_T-Beam_V1 1_Board](https://user-images.githubusercontent.com/3480859/184897311-26bb7c7a-7248-49b5-a4cc-a2ca594fef0b.jpg)
+
+...with the display soldered-on
 ![image](https://user-images.githubusercontent.com/3480859/184507785-934477eb-2121-4b63-9b9d-36a7430b8364.png)
 Photo courtesy Konrad Roeder, WA4OSH
 
