@@ -14,7 +14,7 @@ You will need a good antenna for your tracker.  This section is all about antenn
 Once you have a board with a display and a good antenna, what do I need to flash my board?  See
 
 # Amplifiers
-This section is all about amplifiers that have been used in conjuction with LoRa-APRS trackers.  See
+This section is all about amplifiers that have been used in conjuction with LoRa-APRS trackers.  See [Amplifiers](https://github.com/lora-aprs/LoRa_APRS_Tracker/wiki/Amplifiers)
 
 # References
 Need a couple of articles or videos as an introduction?  Here are the best ones.  See [References](https://github.com/lora-aprs/LoRa_APRS_Tracker/wiki/References)
