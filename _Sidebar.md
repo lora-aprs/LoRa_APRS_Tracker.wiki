@@ -1,0 +1,6 @@
+[![de](https://user-images.githubusercontent.com/3480859/187013533-b5a5f28d-3669-4789-9f41-b85298393130.png)](https://github.com/lora-aprs/LoRa_APRS_Tracker/wiki/Home-de-DE)
+[![us](https://user-images.githubusercontent.com/3480859/187013548-a4deb157-3951-4eb1-a3ff-113fe267bda6.png)](https://github.com/lora-aprs/LoRa_APRS_Tracker/wiki)
+[![es](https://user-images.githubusercontent.com/3480859/187013555-4775da88-460f-43d1-bf23-e9dfe6c626dd.png)](https://github.com/lora-aprs/LoRa_APRS_Tracker/wiki/Home-es-ES)
+[![br](https://user-images.githubusercontent.com/3480859/187013561-38cd4255-9350-4859-b01d-7abde54b499b.png)](https://github.com/lora-aprs/LoRa_APRS_Tracker/wiki/Home-br-BR)
+[![cn](https://user-images.githubusercontent.com/3480859/187013570-7de32313-d4f3-4108-a655-ec389ab81d72.png)](https://github.com/lora-aprs/LoRa_APRS_Tracker/wiki/Home-cn-CN)
+[![cn](https://user-images.githubusercontent.com/3480859/187013576-c97487cd-6000-41b1-80dc-70267ee1e1d1.png)](https://github.com/lora-aprs/LoRa_APRS_Tracker/wiki/Home-ru-RU)
