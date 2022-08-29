@@ -29,6 +29,7 @@ meist zwei bekommt. Deshalb dient dieser Link nur als Beispiel!
 Foto Manuel Lausmann, DO3MLA und TTGO Produktliteratur
 
 ![image](https://user-images.githubusercontent.com/3480859/187122425-c8314c19-64d9-4d17-92dd-51d743267d0e.png)
+
 Foto Klaus-Heinz Hirshelmann, DJ700
 
 
@@ -36,6 +37,7 @@ Dieses Anschlussschema funktioniert sowohl bei TTGO Lora 32 V2, (Heltec beachte 
 und auch beim TTGO T Beam V1
 
 ![image](https://user-images.githubusercontent.com/3480859/187122555-97d70228-fb06-42f7-9644-f25266503dcc.png)
+
 Foto TTGO Produktliteratur
 
 
