@@ -2,7 +2,7 @@
 Written by Manuel Lausmann, DO3MLA
 Translated into English by Konrad Roeder, WA4OSH
 
-Often there's the question whether you could connect a larger OLED display to the Lora APRS Igate and the Lora APRS Tracker. This question can be answered unequivocally with YES. It is important to pay attention to the resolution of 128x64 when you buy the display. There's three minor changes necessary to configure the display to work in I2C mode.  The board comes from the manufacturer configured for a SPI connection (see pictures below).
+Often there's the question whether you could connect a larger OLED display to the Lora APRS Igate and Tracker. This answer is unequivocally with YES. It is important to pay attention to the resolution of 128x64 when you buy the display. There's three minor changes necessary to configure the display to work in I2C mode.  The board comes from the manufacturer configured for a SPI connection (see pictures below).
 
 ![image](https://user-images.githubusercontent.com/3480859/187098108-e53b2049-4e14-4495-ab3a-7374b89298cf.png)
 Foto Manuel Lausmann, DO3MLA
@@ -20,7 +20,7 @@ Foto Manuel Lausmann, DO3MLA
 Short or zero ohm resistor at R5 und R3
 Remove R4
 
-The following is an example of a working 2.42 OLED. However, these OLEDs on Amazon are very expensive, so you consider sourcing the from one of the many China vendorss.  For the same money, you can usually get two.
+The following is an example of a working 2.42 OLED. However, these OLEDs on Amazon are very expensive, so you consider sourcing the from one of the many China vendors.  For the same money, you can usually get two.
 
 ![image](https://user-images.githubusercontent.com/3480859/187122349-5df39b34-2037-4c76-9079-483cda087103.png)
 Foto Manuel Lausmann, DO3MLA und TTGO Produktliteratur
