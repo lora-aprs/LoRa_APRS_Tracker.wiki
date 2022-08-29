@@ -8,6 +8,7 @@ What boards are compatible with the LoRa_APRS_Tracker firmware?  See [Hardware](
 
 # Displays
 What if your board did not come with a display?  See [Displays](https://github.com/lora-aprs/LoRa_APRS_Tracker/wiki/Displays)
+
 How can one connect a larger OLED display? See 
 
 # Antennas
