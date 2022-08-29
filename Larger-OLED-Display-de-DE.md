@@ -30,7 +30,7 @@ Foto Manuel Lausmann, DO3MLA und TTGO Produktliteratur
 
 ![image](https://user-images.githubusercontent.com/3480859/187122425-c8314c19-64d9-4d17-92dd-51d743267d0e.png)
 
-Foto Klaus-Heinz Hirshelmann, DJ700
+Foto Klaus-Heinz Hirshelmann, DJ7OO
 
 
 Dieses Anschlussschema funktioniert sowohl bei TTGO Lora 32 V2, (Heltec beachte GPIO 4, 15)
