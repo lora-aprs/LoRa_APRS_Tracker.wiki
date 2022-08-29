@@ -1,10 +1,8 @@
-# Wie kann man ein größeres OLED-Display anschließen?
-Erstellt von Manuel Lausmann, DO3MLA
+# How can we connect a larger OLED-Display?
+Written by Manuel Lausmann, DO3MLA
+Translated into English by Konrad Roeder, WA4OSH
 
-Öfters kam die Frage auf ob man am Lora APRS Igate und dem Lora APRS Tracker ein größeres OLED 
-Display anschließen kann. Diese Frage kann man eindeutig mit JA beantworten. Wichtig ist es beim 
-Kauf, auf die Auflösung von 128x64 zu achten. Ein kleinerer Umbau ist auch nötig. Display um 
-konfigurieren auf I2C Mode. Auslieferungszustand ist SPI BUS (Siehe Bilder)
+Often there's the question whether you could connect a larger OLED display to the Lora APRS Igate and the Lora APRS Tracker. This question can be answered unequivocally with YES. It is important to pay attention to the resolution of 128x64 when you buy the display. There's three minor changes necessary to configure the display to work in I2C mode.  The board comes from the manufacturer configured for a SPI connection (see pictures below).
 
 ![image](https://user-images.githubusercontent.com/3480859/187098108-e53b2049-4e14-4495-ab3a-7374b89298cf.png)
 Foto Manuel Lausmann, DO3MLA
@@ -18,12 +16,11 @@ Foto Manuel Lausmann, DO3MLA
 ![image](https://user-images.githubusercontent.com/3480859/187098213-8d2e1db0-c2d7-47f9-9ba6-302cfbdcbff0.png)
 Foto Manuel Lausmann, DO3MLA
 
-Lötbrücke auf R5 und R3
-R4 entfernt
+## Configuring the OLED display for I2C
+Short or zero ohm resistor at R5 und R3
+Remove R4
 
-Hier ein Beispiel von einem funktionierenden 2.42 OLED. Allerdings sind diese OLEDs bei Amazon sehr 
-teuer, deshalb sollte man auf einen der vielen Chinahändler ausweichen. Wo man für dasselbe Geld 
-meist zwei bekommt. Deshalb dient dieser Link nur als Beispiel!
+The following is an example of a working 2.42 OLED. However, these OLEDs on Amazon are very expensive, so you consider sourcing the from one of the many China vendorss.  For the same money, you can usually get two.
 
 ![image](https://user-images.githubusercontent.com/3480859/187122349-5df39b34-2037-4c76-9079-483cda087103.png)
 Foto Manuel Lausmann, DO3MLA und TTGO Produktliteratur
@@ -33,8 +30,7 @@ Foto Manuel Lausmann, DO3MLA und TTGO Produktliteratur
 Foto Klaus-Heinz Hirshelmann, DJ7OO
 
 
-Dieses Anschlussschema funktioniert sowohl bei TTGO Lora 32 V2, (Heltec beachte GPIO 4, 15)
-und auch beim TTGO T Beam V1
+This connection scheme works for both TTGO Lora 32 V2, (Heltec note GPIO 4, 15) and the TTGO T Beam V1
 
 ![image](https://user-images.githubusercontent.com/3480859/187122555-97d70228-fb06-42f7-9644-f25266503dcc.png)
 
