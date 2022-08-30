@@ -8,6 +8,9 @@ Amateur radio is also an almost ideal solution to the problem of back up emergen
 ## Low-cost, consumer off the shelf (COTS) hardware
 The LoRa Trackers and iGates can be built from readily available consumer off the shelf hardware.
 
+## Low Power
+LoRa APRS is low-power. LoRa trackers transmit at 100mW. They can be run with off the shelf 2W amplifiers for a bit more range.
+
 ## Range
 LoRa is a chirp spread spectrum technology.  As a result of this novel modulation having [process gain](https://en.wikipedia.org/wiki/Process_gain) LoRa can receive signals far below the noise floor.  Conventional APRS is limited by having to signals above the noise floor.
 
