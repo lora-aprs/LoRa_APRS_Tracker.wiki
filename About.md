@@ -24,11 +24,17 @@ Here's a map
 [LoRa APRS iGates all over the world](http://lora-aprsdirect.sarimesh.net/)
 
 #Where is the data displayed?
-[APRS.FI](https://aprs.fi)
+* [APRS.FI](https://aprs.fi)
+* [Findu.com](https://findu.com/)
 
 # Applications of a LoRa APRS Tracker
 ## Tracking
+A LoRa APRS tracker receives its location via GPS and sends it over a LoRa iGate either directly, or via a LoRa digipeater to an iGate.
+
 ## Weather
+A LoRa APRS weather station collects weather data such as wind speed, wind direction, precipitation, temperature, air pressure, humidity and forwards it towards an iGate
+
 ## Messaging
+A LoRa APRS messaging device and receive data from an iGate and display the text on the display.
 
 
