@@ -23,7 +23,7 @@ LoRa APRS trackers require little power and can run for hours on a Li-ion batter
 Here's a map
 [LoRa APRS iGates all over the world](http://lora-aprsdirect.sarimesh.net/)
 
-#Where is the data displayed?
+# Where is the data displayed?
 * [APRS.FI](https://aprs.fi)
 * [Findu.com](https://findu.com/)
 
