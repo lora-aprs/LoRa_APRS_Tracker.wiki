@@ -15,7 +15,7 @@ How can one connect a larger OLED display? See [Larger OLED Display](https://git
 You will need a good antenna for your tracker.  This section is all about antennas and their expected performance.  See [Antennas](https://github.com/lora-aprs/LoRa_APRS_Tracker/wiki/Antennas)
 
 # Getting started
-Once you have a board with a display and a good antenna, what do you need to flash your board?  See
+Once you have a board with a display and a good antenna, what do you need to flash your board?  See [Getting Started](https://github.com/lora-aprs/LoRa_APRS_Tracker/wiki/Getting-Started)
 
 # Amplifiers
 This section is all about amplifiers that have been used in conjuction with LoRa-APRS trackers.  See [Amplifiers](https://github.com/lora-aprs/LoRa_APRS_Tracker/wiki/Amplifiers)
