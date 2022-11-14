@@ -25,3 +25,5 @@ Need a couple of articles or videos as an introduction?  Here are the best ones.
 
 # Contributors
 There are many people that contributed to this project in many different forms. Our Telegram group is quite active.  If have Telegram on your phone or PC, we would like to invite you to join our chat group on [LoRa-APRS on Telegram](https://t.me/Lora_APRS)
+
+![qrcode](https://user-images.githubusercontent.com/3480859/201747515-e11abc0a-c854-4c4b-bc9d-54a3e8a89e06.png)
