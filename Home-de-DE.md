@@ -19,3 +19,5 @@ Wie kann man ein größeres OLED-Display anschließen? Siehe [Größeres OLED-Di
 # Referenzen
 
 # Beitragende
+
+![qrcode](https://user-images.githubusercontent.com/3480859/201747698-cbe71528-68c3-41f9-954f-54c9f89a3b75.png)
